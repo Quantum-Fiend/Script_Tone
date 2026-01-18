@@ -1,0 +1,30 @@
+# Build directories
+build/
+bin/
+lib/
+*.dll
+*.so
+*.dylib
+*.exe
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake
+
+# IDEs
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.user
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# System
+.DS_Store
+Thumbs.db
